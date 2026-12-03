@@ -13,7 +13,7 @@
   "devDependencies": {
     "@types/katex": "^0.16.8",
     "@types/node": "^22.20.6",
-    "@types/react": "^19.3.2",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.0",
     "hyperformula": "^3.5.0",
